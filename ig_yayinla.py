@@ -32,6 +32,8 @@ KOK = os.path.dirname(os.path.abspath(__file__))
 TAKVIM = os.path.join(KOK, "takvim.json")
 SURUM = os.environ.get("IG_API_SURUM", "v23.0")
 API = f"https://graph.instagram.com/{SURUM}"
+FB_API = f"https://graph.facebook.com/{SURUM}"
+VARSAYILAN_IG_ID = "17841412335837612"  # onozlabs
 
 
 class IGHata(Exception):
@@ -64,8 +66,17 @@ def taban_adres() -> str:
 
 
 def kullanici(token: str) -> tuple[str, str]:
-    me = istek("GET", "me", token, fields="user_id,username")
-    return os.environ.get("IG_USER_ID") or me.get("user_id") or me["id"], me.get("username", "?")
+    """Instagram girişi anahtarı mı, Facebook (işletme) girişi anahtarı mı, kendisi anlar."""
+    global API
+    try:
+        me = istek("GET", "me", token, fields="user_id,username")
+        return os.environ.get("IG_USER_ID") or me.get("user_id") or me["id"], me.get("username", "?")
+    except IGHata as e:
+        print(f"  Instagram girişi anahtarı değil ({e}); Facebook API deneniyor.")
+    API = FB_API
+    uid = os.environ.get("IG_USER_ID") or VARSAYILAN_IG_ID
+    hesap = istek("GET", uid, token, fields="username")
+    return uid, hesap.get("username", "?")
 
 
 def hazir_bekle(kap_id: str, token: str, sure: int = 120) -> None:
@@ -122,7 +133,10 @@ def main() -> int:
     gecikme = dt.timedelta(hours=float(os.environ.get("GECIKME_SAAT", "6")))
 
     if a.kontrol:
-        token = os.environ["IG_TOKEN"]
+        token = os.environ.get("IG_TOKEN", "").strip()
+        if not token:
+            print("IG_TOKEN tanımlı değil.")
+            return 1
         uid, ad = kullanici(token)
         print(f"Hesap: @{ad} (kimlik {uid})")
         taban = taban_adres()
