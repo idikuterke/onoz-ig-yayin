@@ -167,7 +167,10 @@ def main() -> int:
         print(f"[kuru] açıklama {len(g['aciklama'])} karakter; ilk yorum: {g['ilk_yorum']}")
         return 0
 
-    token = os.environ["IG_TOKEN"]
+    token = os.environ.get("IG_TOKEN", "").strip()
+    if not token:
+        print("IG_TOKEN henüz tanımlı değil; yayın atlandı, gönderi bekliyor.")
+        return 0
     uid, ad = kullanici(token)
     try:
         sonuc = karosel_yayinla(g, uid, token, taban_adres())
