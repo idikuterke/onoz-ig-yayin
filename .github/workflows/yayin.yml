@@ -46,6 +46,13 @@ jobs:
           else
             python ig_yayinla.py
           fi
+      - name: 7. gün metrikleri
+        if: always()
+        continue-on-error: true
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          PYTHONIOENCODING: utf-8
+        run: python ig_yayinla.py --metrik
       - name: Durumu kaydet
         if: always()
         run: |

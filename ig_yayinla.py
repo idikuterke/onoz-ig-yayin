@@ -120,17 +120,50 @@ def kaydet(takvim: dict) -> None:
         f.write("\n")
 
 
+METRIKLER = ["reach", "views", "likes", "comments", "saved", "shares", "total_interactions"]
+
+
+def metrik_topla(takvim: dict, simdi: dt.datetime) -> int:
+    """Yayından 7 gün geçmiş, ölçülmemiş gönderilerin istatistiklerini takvime yazar."""
+    token = os.environ.get("IG_TOKEN", "").strip()
+    bekleyen = [g for g in takvim["gonderiler"]
+                if g.get("durum") == "yayinlandi" and g.get("medya_id") and "metrik_7g" not in g
+                and g.get("yayin_zamani")
+                and simdi - dt.datetime.fromisoformat(g["yayin_zamani"]) >= dt.timedelta(days=7)]
+    if not bekleyen or not token:
+        return 0
+    kullanici(token)  # doğru API kökünü seçer
+    for g in bekleyen:
+        olcum = {"zaman": simdi.isoformat(timespec="seconds")}
+        for m in METRIKLER:  # tek tek: desteklenmeyen biri ötekileri bozmasın
+            try:
+                veri = istek("GET", f"{g['medya_id']}/insights", token, metric=m)["data"]
+                olcum[m] = veri[0]["values"][0]["value"] if veri else None
+            except (IGHata, KeyError, IndexError) as e:
+                olcum[m] = None
+                print(f"  {g['kod']} {m} alınamadı: {e}")
+        g["metrik_7g"] = olcum
+        print(f"7. gün metriği: {g['kod']} {olcum}")
+    kaydet(takvim)
+    return len(bekleyen)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--kuru", action="store_true")
     ap.add_argument("--kontrol", action="store_true")
     ap.add_argument("--zorla", metavar="KOD")
+    ap.add_argument("--metrik", action="store_true", help="yalnız 7. gün metriklerini topla")
     a = ap.parse_args()
 
     with open(TAKVIM, encoding="utf-8") as f:
         takvim = json.load(f)
     simdi = dt.datetime.now(dt.timezone.utc)
     gecikme = dt.timedelta(hours=float(os.environ.get("GECIKME_SAAT", "6")))
+
+    if a.metrik:
+        metrik_topla(takvim, simdi)
+        return 0
 
     if a.kontrol:
         token = os.environ.get("IG_TOKEN", "").strip()
