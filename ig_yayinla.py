@@ -162,11 +162,16 @@ def main() -> int:
                 if a.kuru:
                     print(f"[kuru] KAÇTI olarak işaretlenecekti: {g['kod']}")
                     continue
-                g["durum"] = "kacti"
-                g["not"] = f"{simdi:%Y-%m-%d %H:%M} UTC itibarıyla {gecikme} geç kaldı; elle karar ver."
-                print(f"KAÇTI: {g['kod']} ({g['zaman']}) — otomatik atılmadı.")
+                # Gece yarısı yayın yapmak yerine ertesi akşam aynı saate kaydır; kuyrukta kalsın.
+                yeni = zaman
+                while yeni + gecikme < simdi:
+                    yeni += dt.timedelta(days=1)
+                g.setdefault("kaydirmalar", []).append(f"{g['zaman']} -> {yeni.isoformat()}")
+                g["zaman"] = yeni.isoformat()
+                print(f"KAÇTI: {g['kod']} — {g['zaman']} saatine kaydırıldı.")
                 kaydet(takvim)
-                continue
+                if yeni > simdi:
+                    continue
             adaylar.append(g)
 
     if not adaylar:
