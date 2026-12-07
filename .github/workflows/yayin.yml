@@ -4,7 +4,7 @@ on:
   schedule:
     # 16:20–18:50 UTC = 19:20–21:50 Türkiye; vakti gelen gönderi ilk çalışmada atılır.
     # GitHub zamanlayıcısı birkaç dakika gecikebilir, sık çalıştırma bunu telafi eder.
-    - cron: "*/10 16-18 * * *"
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
     inputs:
       zorla:
