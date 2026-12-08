@@ -1,4 +1,7 @@
-"""takvim.json'da vakti gelen Instagram karoselini yayınlar ve ilk yorumu atar.
+"""takvim.json'da vakti gelen Instagram karoselini ya da reelini yayınlar ve ilk yorumu atar.
+
+Gönderi türleri: "karosel" (slaytlar: GORSEL_TABAN altında) ve
+"reel" (video + kapak: docs/ altında, GitHub Pages'ten VIDEO_TABAN ile sunulur).
 
 Instagram API (Instagram ile giriş) kullanır: graph.instagram.com
 Gerekli ortam değişkenleri:
@@ -114,6 +117,35 @@ def karosel_yayinla(g: dict, uid: str, token: str, taban: str) -> dict:
     return {"medya_id": medya, "link": link}
 
 
+def video_taban() -> str:
+    """Reel videoları GitHub Pages'ten (docs/) sunulur: doğru video/mp4 türüyle gelir."""
+    taban = os.environ.get("VIDEO_TABAN", "").strip()
+    if not taban and os.environ.get("GITHUB_REPOSITORY"):
+        sahip, depo = os.environ["GITHUB_REPOSITORY"].split("/", 1)
+        taban = f"https://{sahip}.github.io/{depo}/"
+    if not taban:
+        taban = "https://idikuterke.github.io/onoz-ig-yayin/"
+    return taban if taban.endswith("/") else taban + "/"
+
+
+def reel_yayinla(g: dict, uid: str, token: str) -> dict:
+    taban = video_taban()
+    p = {"media_type": "REELS", "video_url": taban + g["video"], "caption": g["aciklama"],
+         "share_to_feed": "true"}
+    if g.get("kapak"):
+        p["cover_url"] = taban + g["kapak"]
+    kap = istek("POST", f"{uid}/media", token, **p)["id"]
+    print(f"  video yüklendi, işleniyor: {g['video']}")
+    hazir_bekle(kap, token, sure=900)
+    medya = istek("POST", f"{uid}/media_publish", token, creation_id=kap)["id"]
+    link = istek("GET", medya, token, fields="permalink").get("permalink", "")
+    return {"medya_id": medya, "link": link}
+
+
+def ilk_dosya(g: dict) -> str:
+    return g["video"] if g.get("tur") == "reel" else g["slaytlar"][0]
+
+
 def kaydet(takvim: dict) -> None:
     with open(TAKVIM, "w", encoding="utf-8") as f:
         json.dump(takvim, f, ensure_ascii=False, indent=2)
@@ -175,7 +207,7 @@ def main() -> int:
         taban = taban_adres()
         siradaki = next((g for g in takvim["gonderiler"] if g["durum"] == "bekliyor"), None)
         if siradaki:
-            url = taban + siradaki["slaytlar"][0]
+            url = (video_taban() if siradaki.get("tur") == "reel" else taban) + ilk_dosya(siradaki)
             r = requests.head(url, timeout=30)
             print(f"Görsel adresi {r.status_code} {r.headers.get('content-type')}: {url}")
             print(f"Sıradaki: {siradaki['kod']} @ {siradaki['zaman']}")
@@ -213,9 +245,12 @@ def main() -> int:
         return 1 if any(g["durum"] == "kacti" for g in takvim["gonderiler"]) else 0
 
     g = adaylar[0]  # her çalışmada en fazla bir gönderi
-    print(f"Yayınlanacak: {g['kod']} — {g['baslik']} ({len(g['slaytlar'])} slayt)")
+    reel = g.get("tur") == "reel"
+    icerik = f"reel {g['video']}" if reel else f"{len(g['slaytlar'])} slayt"
+    print(f"Yayınlanacak: {g['kod']} — {g['baslik']} ({icerik})")
     if a.kuru:
-        print(f"[kuru] görsel kökü: {os.environ.get('GORSEL_TABAN', '(Actions içinde bulunur)')}")
+        kok = video_taban() if reel else os.environ.get('GORSEL_TABAN', '(Actions içinde bulunur)')
+        print(f"[kuru] dosya kökü: {kok}")
         print(f"[kuru] açıklama {len(g['aciklama'])} karakter; ilk yorum: {g['ilk_yorum']}")
         return 0
 
@@ -225,7 +260,7 @@ def main() -> int:
         return 0
     uid, ad = kullanici(token)
     try:
-        sonuc = karosel_yayinla(g, uid, token, taban_adres())
+        sonuc = reel_yayinla(g, uid, token) if reel else karosel_yayinla(g, uid, token, taban_adres())
     except IGHata as e:
         g.setdefault("hatalar", []).append(f"{simdi:%Y-%m-%d %H:%M} UTC: {e}")
         kaydet(takvim)
