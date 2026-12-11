@@ -235,7 +235,7 @@
     {
       "kod": "karasal-yasam-k10",
       "baslik": "Boynu ve bileği olan bir balık olur mu?",
-      "zaman": "2026-12-17T18:30:00+03:00",
+      "zaman": "2026-12-17T21:00:00+03:00",
       "tur": "karosel",
       "slaytlar": [
         "gorsel/karasal-yasam-k10/01.jpg",
@@ -249,6 +249,23 @@
       "aciklama": "Boynu ve bileği olan bir balık olur mu?\n\nBir balık ama boynu var. Yüzgeçlerinin içinde bilek kemikleri var.\n\n375 milyon yıl önce yaşayan Tiktaalik roseae, sığ sularda gövdesini yüzgeçleri üzerinde yukarı kaldırabiliyordu. Henüz karada yürümüyordu ama kıyıya hiç bu kadar yakınlaşmamıştı.\n\nKaraya çıkan ilk canlı değildi belki; ama balıktan dört ayaklıya uzanan yolun en ikonik durağı oldu.\n\nKarada Yaşam 10/26 · Sıradaki: İlk parmaklar.\n\nSonra dönmek için kaydet. Bağlantılar profilde.\n\nFosil fotoğrafı dışındaki görseller yapay zekâ canlandırmasıdır.\nFotoğraf: James St. John · Wikimedia Commons · CC BY 2.0 · kırpıldı\n\n#KaradaYaşam #ONOZAtlas #Paleontoloji #Evrim #DoğaTarihi #Tiktaalik #Devoniyen",
       "ilk_yorum": "Tiktaalik'in hangi özelliği seni daha çok şaşırttı: özgürce hareket eden boynu mu, yüzgeçlerindeki bilek kemikleri mi?",
       "alt_metin": "Sığ bir suyun içinde başını yukarı kaldırmış duran Tiktaalik roseae ve arka planda sisli orman manzarası. Temsili görsel.",
+      "durum": "bekliyor"
+    },
+    {
+      "kod": "atlas-a1-ilk-dev",
+      "baslik": "Ağaçlardan önce karadaki en büyük canlı neydi?",
+      "zaman": "2026-12-17T18:30:00+03:00",
+      "tur": "reel",
+      "proje": "onoz-atlas",
+      "video": "video/atlas-a1-ilk-dev.mp4",
+      "kapak": "video/atlas-a1-ilk-dev.jpg",
+      "aciklama": "Ağaçlardan önce karadaki en büyük canlı neydi? 👀\nTahminini yaz: 1, 2 ya da 3.\n\n400 milyon yıl önce, henüz hiçbir ağacın kök salmadığı ovalarda sekiz metrelik sütunlar yükseliyordu. Ne dalları vardı ne yaprakları.\nUzun yıllar dev bir mantar sanıldı. Ancak güncel araştırmalar bu bağı netleştiremiyor. Prototaxites belki de tamamen kendine özgü, soyu tükenmiş bir yaşam dalıydı.\n\nKarada Yaşam'ın 26 durağı profilde. Sıradakini kaçırmamak için takip et.\n\nFosil fotoğrafı dışındaki görseller yapay zekâ canlandırmasıdır.\nFotoğraf: Parasitaxus · Wikimedia Commons · CC BY 4.0\n\n#Prototaxites #Devoniyen #Paleontoloji #Evrim #Fosil #KaradaYaşam #ONOZAtlas #Bilim",
+      "ilk_yorum": "Ben 3'ü seçtim: kimliği hâlâ tartışılan bir dev. Sen hangisini seçtin? 👇",
+      "youtube": {
+        "baslik": "Ağaçlardan önce karadaki en büyük canlı neydi? Prototaxites #Shorts",
+        "aciklama": "Ağaçlardan önce karadaki en büyük canlı neydi? Tahminini yaz: 1, 2 ya da 3.\n\n400 milyon yıl önce, henüz hiçbir ağacın kök salmadığı ovalarda sekiz metrelik sütunlar yükseliyordu. Uzun yıllar dev bir mantar sanıldı. Ancak güncel araştırmalar bu bağı netleştiremiyor.\n\nFosil fotoğrafı dışındaki görseller yapay zekâ canlandırmasıdır.\nFotoğraf: Parasitaxus · Wikimedia Commons · CC BY 4.0\n\nONOZ Atlas · Karada Yaşam\n\n#Prototaxites #Devoniyen #Paleontoloji #Evrim #Fosil #Shorts",
+        "ilk_yorum": "Ben 3'ü seçtim: kimliği hâlâ tartışılan bir dev. Sen hangisini seçtin? 👇"
+      },
       "durum": "bekliyor"
     },
     {
