@@ -54,7 +54,17 @@
       "yayin_zamani": "2026-12-07T16:10:58+00:00",
       "medya_id": "18603584887071955",
       "link": "https://www.instagram.com/p/Dgp1An8l9tG/",
-      "yorum_id": "18123880169595528"
+      "yorum_id": "18123880169595528",
+      "metrik_7g": {
+        "zaman": "2026-12-15T11:00:51+00:00",
+        "reach": null,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "saved": null,
+        "shares": null,
+        "total_interactions": null
+      }
     },
     {
       "kod": "karasal-yasam-k06",
