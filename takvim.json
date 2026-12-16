@@ -117,7 +117,17 @@
       "yayin_zamani": "2026-12-09T15:31:29+00:00",
       "medya_id": "17919313815512734",
       "link": "https://www.instagram.com/reel/Dgu6C2_BBzt/",
-      "yorum_id": "18355261468265161"
+      "yorum_id": "18355261468265161",
+      "metrik_7g": {
+        "zaman": "2026-12-16T15:32:09+00:00",
+        "reach": null,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "saved": null,
+        "shares": null,
+        "total_interactions": null
+      }
     },
     {
       "kod": "karasal-yasam-k07",
@@ -266,7 +276,11 @@
         "aciklama": "Kâşgarlı Mahmud bu yıldızın adını \"Temürkazuk\" diye yazdı: Demir Kazık. Bütün gök onun çevresinde döner.\nBu gece kuzeye bak, sonra yorumlara yaz: Senin yörende ona ne denir? Babaannen, deden ne derdi? 👇\nKaynak: Dîvânu Lugâti't-Türk (Atalay), C. III · B. Ögel, Türk Mitolojisi, C. II\n\n📲 Gökyüzü Günlüğü'nü indir (Google Play):\nhttps://play.google.com/store/apps/details?id=com.ibilir.gokyuzugunlugu&utm_source=youtube&utm_campaign=shorts-2026-12\nLink kanal sayfasında da var.\n\nGökyüzü Günlüğü · ONOZ Labs\n\n#kutupyıldızı #demirkazık #astronomi #divanılügatitürk #gökyüzügünlüğü #Shorts",
         "ilk_yorum": "Ögel'e göre Urfa ve Konya'da ona \"Demir zikke\" denirmiş. Senin yörende ne denir? 👇"
       },
-      "durum": "bekliyor"
+      "durum": "yayinlandi",
+      "yayin_zamani": "2026-12-16T15:31:22+00:00",
+      "medya_id": "18119784401169660",
+      "link": "https://www.instagram.com/reel/DhA7mT4BP82/",
+      "yorum_id": "18034802534939934"
     },
     {
       "kod": "karasal-yasam-k10",
