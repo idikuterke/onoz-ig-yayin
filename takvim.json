@@ -151,7 +151,17 @@
       "yayin_zamani": "2026-12-10T15:31:19+00:00",
       "medya_id": "18136502005790488",
       "link": "https://www.instagram.com/p/Dgxe5GGIP0Q/",
-      "yorum_id": "18361456747266748"
+      "yorum_id": "18361456747266748",
+      "metrik_7g": {
+        "zaman": "2026-12-17T15:32:03+00:00",
+        "reach": null,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "saved": null,
+        "shares": null,
+        "total_interactions": null
+      }
     },
     {
       "kod": "gokyazi-g2-kart-sec",
@@ -316,7 +326,11 @@
         "aciklama": "Ağaçlardan önce karadaki en büyük canlı neydi? Tahminini yaz: 1, 2 ya da 3.\n\n400 milyon yıl önce, henüz hiçbir ağacın kök salmadığı ovalarda sekiz metrelik sütunlar yükseliyordu. Uzun yıllar dev bir mantar sanıldı. Ancak güncel araştırmalar bu bağı netleştiremiyor.\n\nFosil fotoğrafı dışındaki görseller yapay zekâ canlandırmasıdır.\nFotoğraf: Parasitaxus · Wikimedia Commons · CC BY 4.0\n\nONOZ Atlas · Karada Yaşam\n\n#Prototaxites #Devoniyen #Paleontoloji #Evrim #Fosil #Shorts",
         "ilk_yorum": "Ben 3'ü seçtim: kimliği hâlâ tartışılan bir dev. Sen hangisini seçtin? 👇"
       },
-      "durum": "bekliyor"
+      "durum": "yayinlandi",
+      "yayin_zamani": "2026-12-17T15:31:22+00:00",
+      "medya_id": "18117376574142684",
+      "link": "https://www.instagram.com/reel/DhDgY-nuXvR/",
+      "yorum_id": "18394477918231233"
     },
     {
       "kod": "gokyazi-g3-koyun-yili",
