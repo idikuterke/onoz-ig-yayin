@@ -247,7 +247,17 @@
       "yayin_zamani": "2026-12-13T16:14:57+00:00",
       "medya_id": "18233420869336810",
       "link": "https://www.instagram.com/p/Dg5SSUqj1Re/",
-      "yorum_id": "18044657546893832"
+      "yorum_id": "18044657546893832",
+      "metrik_7g": {
+        "zaman": "2026-12-20T17:32:09+00:00",
+        "reach": null,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "saved": null,
+        "shares": null,
+        "total_interactions": null
+      }
     },
     {
       "kod": "gokyazi-g1-olum-karti",
