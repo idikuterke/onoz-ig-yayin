@@ -394,7 +394,17 @@
       "yayin_zamani": "2026-12-17T15:31:22+00:00",
       "medya_id": "18117376574142684",
       "link": "https://www.instagram.com/reel/DhDgY-nuXvR/",
-      "yorum_id": "18394477918231233"
+      "yorum_id": "18394477918231233",
+      "metrik_7g": {
+        "zaman": "2026-12-24T15:32:20+00:00",
+        "reach": null,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "saved": null,
+        "shares": null,
+        "total_interactions": null
+      }
     },
     {
       "kod": "gokyazi-g3-koyun-yili",
@@ -562,7 +572,11 @@
       "aciklama": "Balık sanılıp yıllarca rafta bekletilen bu fosilin sırrı neydi?\n\n1971, İskoçya. Bir fosil bulunuyor ve balık sanılarak raflara kaldırılıyor.\n\nYıllar sonra yapılan detaylı incelemeler gerçeği açığa çıkardı: Bu bir dört ayaklıydı. Pederpes finneyae'nin ayağında beş sağlam parmak vardı ve parmaklar artık doğrudan öne bakıyordu. Bir kürek değil, gerçekten yürüyebilen bir ayak.\n\nFosil, neredeyse hiç dört ayaklı fosiline rastlanmayan bir zaman dilimine ait: 359 ile 345 milyon yıl arası, yani Romer Boşluğu.\n\nKarada Yaşam 13/26 · Sıradaki: Tarihin en büyük kırkayağı.\n\nSeriyi kaçırmamak için takip et. Bağlantılar profilde.\n\nMüze modeli dışındaki görseller yapay zekâ canlandırmasıdır.\nFotoğraf: Paleocolour · Wikimedia Commons · CC0 · kırpıldı\n\n#KaradaYaşam #ONOZAtlas #Paleontoloji #Evrim #DoğaTarihi #Pederpes #RomerBoşluğu #İskoçya",
       "ilk_yorum": "Sana hangisi daha ilginç geliyor: bir fosilin 30 yıl yanlış rafta durması mı, beş parmağının öne bakması mı?",
       "alt_metin": "Sisli bir ormanda çamurlu zemin üzerinde duran Pederpes finneyae. Temsili görsel.",
-      "durum": "bekliyor"
+      "durum": "yayinlandi",
+      "yayin_zamani": "2026-12-24T15:31:32+00:00",
+      "medya_id": "18393648592229674",
+      "link": "https://www.instagram.com/p/DhViBl6oLcY/",
+      "yorum_id": "18006779784009914"
     },
     {
       "kod": "gokyazi-g6-ay-ata",
