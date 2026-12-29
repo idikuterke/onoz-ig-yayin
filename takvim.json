@@ -593,7 +593,17 @@
       "yayin_zamani": "2026-12-22T15:31:28+00:00",
       "medya_id": "18130194365513131",
       "link": "https://www.instagram.com/p/DhQYcYOIN-T/",
-      "yorum_id": "18158652754527297"
+      "yorum_id": "18158652754527297",
+      "metrik_7g": {
+        "zaman": "2026-12-29T15:32:44+00:00",
+        "reach": null,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "saved": null,
+        "shares": null,
+        "total_interactions": null
+      }
     },
     {
       "kod": "gokyuzu-r7-dolunay",
@@ -763,7 +773,11 @@
       "aciklama": "Yumurtayı suya bırakma zorunluluğunu hangi küçük sürüngenin soyu bitirdi?\n\nKanada'nın Nova Scotia eyaletindeki Joggins kayalıklarında, içleri boşalmış kadim ağaç kütüklerinin fosilleri yükseliyor.\n\nBu kütüklerin içinde yirmi santimetrelik bir canlının izlerine rastlandı: Hylonomus lyelli, bilinen en eski kesin sürüngen. Onun soyu bir eşiği sonsuza dek değiştirdi: kabuklu yumurta. Artık yumurtayı suya bırakmak gerekmiyordu.\n\nSürüngenler, kuşlar ve memeliler; hepsi bu adımın mirasçısı.\n\nKarada Yaşam 15/26 · Sıradaki: Gökyüzünün ilk devi.\n\nSeriyi kaçırmamak için takip et. Bağlantılar profilde.\n\nFosil fotoğrafı ve müze modeli dışındaki görseller yapay zekâ canlandırmasıdır.\nFotoğraf: Natural History Museum, London (düzenleme: Pardo, Lennie & Anderson 2020) · Wikimedia Commons · CC BY 4.0\nFotoğraf: Ghedoghedo · Wikimedia Commons · CC BY-SA 4.0 · kırpıldı\n\n#KaradaYaşam #ONOZAtlas #Paleontoloji #Evrim #DoğaTarihi #Hylonomus #Karbonifer #NovaScotia",
       "ilk_yorum": "Kabuklu yumurtayı sen nasıl anlatırdın: cebe sığan bir gölet mi, yoksa bambaşka bir şey mi?",
       "alt_metin": "Ormanlık alanda çürümüş bir ağaç kütüğünün üzerinde duran Hylonomus lyelli. Temsili görsel.",
-      "durum": "bekliyor"
+      "durum": "yayinlandi",
+      "yayin_zamani": "2026-12-29T15:31:53+00:00",
+      "medya_id": "18396410788239587",
+      "link": "https://www.instagram.com/p/DhiaC1ijcYX/",
+      "yorum_id": "17964586104014344"
     },
     {
       "kod": "karada-r01",
