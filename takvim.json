@@ -624,7 +624,17 @@
       "yayin_zamani": "2026-12-23T13:45:48+00:00",
       "medya_id": "18137510885484821",
       "link": "https://www.instagram.com/reel/DhSxFBHh6en/",
-      "yorum_id": "18240796141324946"
+      "yorum_id": "18240796141324946",
+      "metrik_7g": {
+        "zaman": "2026-12-30T15:32:44+00:00",
+        "reach": null,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "saved": null,
+        "shares": null,
+        "total_interactions": null
+      }
     },
     {
       "kod": "karasal-yasam-k13",
@@ -794,7 +804,11 @@
         "aciklama": "Bu izleri kim bıraktı?\n\nKanada'da 500 milyon yıllık bir kumtaşında, karadaki en eski ayak izlerinden biri duruyor. İki sıra minik ayak ve ortada bir kuyruk izi.\n\nBu izleri bırakan hayvanın kendisi hiç bulunamadı. Kimliği tartışmalı olsa da, en güçlü adayın soyu tükenmiş bir eklembacaklı olan euthycarcinoid olabileceği düşünülüyor. Bu henüz karada yaşam değildi; sudan çıkıp geri dönülen kısa gezintilerdi.\n\nKarada Yaşam 1/26 · Sıradaki: Karanın ilk halısı.\n\nSeriyi kaçırmamak için takip et.\n\nFosil, müze fotoğrafları ve çizimler dışındaki görseller yapay zekâ canlandırmasıdır.\nFotoğraf: FossilDS · Wikimedia Commons · CC0\nGörseller kırpıldı ve hareketlendirildi.\n\n#KaradaYaşam #ONOZAtlas #Paleontoloji #Evrim #DoğaTarihi #Protichnites #Kambriyen #Shorts",
         "ilk_yorum": "Sence bu izleri bırakan hayvan karaya neden çıkmıştı?"
       },
-      "durum": "bekliyor"
+      "durum": "yayinlandi",
+      "yayin_zamani": "2026-12-30T15:31:51+00:00",
+      "medya_id": "18106748693469058",
+      "link": "https://www.instagram.com/reel/Dhk-zjQxjo9/",
+      "yorum_id": "17918371065483236"
     },
     {
       "kod": "karasal-yasam-k16",
