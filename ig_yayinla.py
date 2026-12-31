@@ -134,6 +134,8 @@ def reel_yayinla(g: dict, uid: str, token: str) -> dict:
          "share_to_feed": "true"}
     if g.get("kapak"):
         p["cover_url"] = taban + g["kapak"]
+    if g.get("ortaklar"):  # ortak gönderi daveti; karşı hesap uygulamadan kabul eder
+        p["collaborators"] = json.dumps(g["ortaklar"])
     kap = istek("POST", f"{uid}/media", token, **p)["id"]
     print(f"  video yüklendi, işleniyor: {g['video']}")
     hazir_bekle(kap, token, sure=900)
