@@ -687,7 +687,17 @@
       "yayin_zamani": "2026-12-24T16:05:29+00:00",
       "medya_id": "17976312063214519",
       "link": "https://www.instagram.com/reel/DhVl3XTvpA8/",
-      "yorum_id": "18131732326909924"
+      "yorum_id": "18131732326909924",
+      "metrik_7g": {
+        "zaman": "2026-12-31T16:06:20+00:00",
+        "reach": null,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "saved": null,
+        "shares": null,
+        "total_interactions": null
+      }
     },
     {
       "kod": "gokyazi-g5-zar-fali",
