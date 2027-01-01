@@ -718,7 +718,17 @@
       "yayin_zamani": "2026-12-25T15:31:32+00:00",
       "medya_id": "18184545844382477",
       "link": "https://www.instagram.com/reel/DhYGxYJT5_G/",
-      "yorum_id": "18103429217400039"
+      "yorum_id": "18103429217400039",
+      "metrik_7g": {
+        "zaman": "2027-01-01T15:33:20+00:00",
+        "reach": null,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "saved": null,
+        "shares": null,
+        "total_interactions": null
+      }
     },
     {
       "kod": "gokyuzu-r6-jupiter",
@@ -887,7 +897,11 @@
         "aciklama": "Bitkilerden önce karayı ne örtüyordu?\n\nKarada henüz hiçbir bitki yokken, yeryüzü büyük olasılıkla tamamen cansız değildi. Kayaların üzeri bakteriler, mantarlar ve alglerden oluşan ince bir tabakayla kaplıydı.\n\nBu mikroskobik topluluklar kayaları yavaş yavaş aşındırarak karanın ilk toprağını hazırladı. O dönemden doğrudan fosil henüz yok; geçmişi bugünkü benzerlerinden okuyoruz.\n\nKarada Yaşam 2/26 · Sıradaki: Önce sporlar geldi.\n\nSeriyi kaçırmamak için takip et.\n\nFosil, müze fotoğrafları ve çizimler dışındaki görseller yapay zekâ canlandırmasıdır.\nFotoğraf: NPS / Joshua Tree · Wikimedia Commons · kamu malı\nGörseller kırpıldı ve hareketlendirildi.\n\n#KaradaYaşam #ONOZAtlas #Paleontoloji #Evrim #DoğaTarihi #MikrobiyalMat #Siyanobakteri #Shorts",
         "ilk_yorum": "Bastığın toprağın ilk mimarlarının mikroplar olduğunu biliyor muydun?"
       },
-      "durum": "bekliyor"
+      "durum": "yayinlandi",
+      "yayin_zamani": "2027-01-01T15:32:18+00:00",
+      "medya_id": "18136725796883359",
+      "link": "https://www.instagram.com/reel/DhqIbLjPqX6/",
+      "yorum_id": "18024014747976913"
     },
     {
       "kod": "gokyuzu-r9-isik-yasi",
