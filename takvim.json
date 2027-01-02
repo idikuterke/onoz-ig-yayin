@@ -749,7 +749,17 @@
       "yayin_zamani": "2026-12-26T15:45:28+00:00",
       "medya_id": "18146765545625613",
       "link": "https://www.instagram.com/reel/DhatRQDBUTo/",
-      "yorum_id": "18139900999665230"
+      "yorum_id": "18139900999665230",
+      "metrik_7g": {
+        "zaman": "2027-01-02T15:46:21+00:00",
+        "reach": null,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "saved": null,
+        "shares": null,
+        "total_interactions": null
+      }
     },
     {
       "kod": "karasal-yasam-k14",
